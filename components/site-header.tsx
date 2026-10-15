@@ -4,7 +4,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-30 border-b border-border/80 bg-background/85 backdrop-blur-md">
       <div className="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-5 py-3 sm:px-8">
-        <a href="#top" className="text-sm font-medium tracking-tight text-foreground">
+        <a href="/#top" className="text-sm font-medium tracking-tight text-foreground">
           {profile.name}
         </a>
         <a

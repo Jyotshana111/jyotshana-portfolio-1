@@ -1,8 +1,8 @@
-import { Background } from "@/components/background"
 import { Contact } from "@/components/contact"
 import { Experience } from "@/components/experience"
 import { Hero } from "@/components/hero"
 import { Intro } from "@/components/intro"
+import { Research } from "@/components/research"
 import { Dock } from "@/components/dock"
 import { SiteHeader } from "@/components/site-header"
 import { Work } from "@/components/work"
@@ -21,9 +21,9 @@ export default function Page() {
       <main id="content">
         <Hero />
         <Intro />
+        <Research />
         <Experience />
         <Work />
-        <Background />
         <Contact />
       </main>
       <Dock />

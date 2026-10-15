@@ -1,5 +1,4 @@
 import { experience, experienceLead } from "@/content"
-import { BulletList } from "@/components/bullet-list"
 import { DateRange } from "@/components/date-range"
 import { Section } from "@/components/section"
 
@@ -23,10 +22,9 @@ export function Experience() {
                 {role.title}
                 {role.location ? <span> · {role.location}</span> : null}
               </p>
-              <p className="mt-3 max-w-[62ch] text-sm font-medium text-pretty">
+              <p className="mt-2 max-w-[62ch] text-sm text-muted-foreground text-pretty">
                 {role.summary}
               </p>
-              <BulletList items={role.bullets} />
             </article>
           </li>
         ))}

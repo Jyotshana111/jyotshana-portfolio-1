@@ -14,10 +14,10 @@ export function Section({ id, title, index, children, className }: SectionProps)
     <section
       id={id}
       aria-labelledby={`${id}-heading`}
-      className={cn("scroll-mt-20 py-14 sm:py-20", className)}
+      className={cn("scroll-mt-20 py-9 sm:py-12", className)}
     >
       <div className="mx-auto w-full max-w-5xl px-5 sm:px-8">
-        <div className="mb-8 flex items-baseline gap-3 sm:mb-10">
+        <div className="mb-6 flex items-baseline gap-3 sm:mb-7">
           {index ? (
             <span className="font-mono text-sm text-primary tabular-nums">
               {index}

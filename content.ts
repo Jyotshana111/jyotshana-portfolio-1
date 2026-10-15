@@ -32,9 +32,7 @@ export const profile = {
 } as const
 
 export const intro = [
-  "I’m Jyotshana, a software engineer with experience in Oracle enterprise directory services, applied-AI products, and geospatial research. I focus on reliability, clear behavior, and tools that help people make better-informed decisions.",
-  "My work spans platform engineering at Oracle, applied-AI products, and satellite-data research. Across each, I bring a practical focus: understand the system, verify the evidence, and build for reliable use.",
-  "I’m especially interested in software that makes complex work clearer for the people using it.",
+  "I’m Jyotshana, a software engineer working across enterprise platforms, applied AI, and geospatial research. I build reliable software that makes complex work clearer for the people who use it.",
 ] as const
 
 export const thanks = "For software, applied AI, or a good conversation."
@@ -356,16 +354,16 @@ export const education: readonly EducationItem[] = [
 ]
 
 export const awards = [
-  "Research paper under review at Artificial Intelligence in Agriculture: “Machine Learning-Driven Approach for Modelling Milk Production in India” – developed multiple ML regression models using a 23-year dataset to forecast milk production, with XGBoost achieving the best performance at an R² of 0.89.",
   "International Conference on ETSSAA (Feb 2024): Poster presentation on “Analysis of Language Proficiency in Natural Language using NLP.”",
   "Earned AI Foundations and Generative AI certifications from Oracle (2025), covering responsible AI principles.",
 ] as const
 
 export const nav = [
-  { href: "#experience", label: "Experience" },
-  { href: "#work", label: "Work" },
-  { href: "#background", label: "Background" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#top", label: "Home" },
+  { href: "/#experience", label: "Experience" },
+  { href: "/#work", label: "Work" },
+  { href: "/background", label: "More" },
+  { href: "/#contact", label: "Contact" },
 ] as const
 
 export const contacts = [
