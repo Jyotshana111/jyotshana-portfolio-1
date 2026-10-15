@@ -29,6 +29,19 @@ export function Work() {
                   {project.note}
                 </p>
               ) : null}
+              {project.bullets.length > 0 ? (
+                <details className="group mt-4 border-t border-border pt-3">
+                  <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 text-sm font-medium marker:hidden hover:text-primary [&::-webkit-details-marker]:hidden">
+                    <span>Project details</span>
+                    <span aria-hidden="true" className="text-muted-foreground transition-transform group-open:rotate-45">+</span>
+                  </summary>
+                  <ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted-foreground">
+                    {project.bullets.map((bullet) => (
+                      <li key={bullet}>{bullet}</li>
+                    ))}
+                  </ul>
+                </details>
+              ) : null}
               {project.links ? (
                 <ul className="mt-4 flex flex-wrap gap-2">
                   {project.links.map((link) => (

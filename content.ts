@@ -35,9 +35,10 @@ export const intro = [
   "I’m Jyotshana, a software engineer working across enterprise platforms, applied AI, and geospatial research. I build reliable software that makes complex work clearer for the people who use it.",
 ] as const
 
-export const thanks = "For software, applied AI, or a good conversation."
+export const thanks =
+  "For software engineering roles, research, or project inquiries, please get in touch."
 
-export const contactHeading = "Let’s make it clearer."
+export const contactHeading = "Contact"
 
 export const experienceLead = "A quick timeline."
 
@@ -159,13 +160,9 @@ export const projects: readonly Project[] = [
     stack: "Python · React · Spring Boot · FastAPI · Streamlit",
     note: "Suggestions for human review, not automatic decisions.",
     bullets: [
-      "Give it an issue title and optional description and it proposes Bug, Docs, or Enhancement, plus five linked reports from the collected pandas issues. A person still decides the label and whether two issues are duplicates.",
-      "collect.py uses GitHub Search to save the title, body, labels, URL, and creation date for 1,000 recent issues in pandas-dev/pandas. Training keeps issues with exactly one target label: 713 examples (Bug 459, Docs 144, Enhancement 110).",
-      "Title prefixes such as BUG: and DOC: are removed before training so the model cannot learn the label from the prefix.",
-      "TF-IDF word and two-word phrases, all-MiniLM-L6-v2 sentence embeddings, and a balanced logistic regression classifier. The model is saved with Joblib.",
-      "Related-issue search normalizes embeddings for all 1,000 stored issues and ranks them with cosine similarity. The score measures text closeness, not a confirmed duplicate.",
-      "On a stratified 80/20 split of the saved dataset, the classifier reached 0.94 accuracy on 143 held-out issues. Held-out F1 was 0.96 for Bug, 0.88 for Docs, and 0.91 for Enhancement.",
-      "Local route: React + Vite to Spring Boot /api/analyze to FastAPI /analyze, then the Python model. The public Streamlit demo runs the same saved model.",
+      "Suggests Bug, Docs, or Enhancement and surfaces five similar pandas issues for a maintainer to review.",
+      "Combines TF-IDF, sentence embeddings, and logistic regression; on a held-out set of 143 issues, the classifier reached 0.94 accuracy.",
+      "The local app connects React, Spring Boot, and FastAPI; a Streamlit demo runs the same saved model.",
     ],
     links: [
       {
@@ -191,12 +188,9 @@ export const projects: readonly Project[] = [
     stack: "Next.js · TypeScript · Ollama · Gemma 3",
     note: "The app does not rank candidates, assign a match percentage, or recommend hiring decisions.",
     bullets: [
-      "A local, single-user workspace. It accepts a CV and job description, identifies job-related requirements, shows what the CV does or does not evidence, and drafts interview questions with source quotations.",
-      "The default model is Gemma 3 gemma3:4b through Ollama. It was not trained or fine-tuned for recruitment. The model proposes up to 16 job requirements and five interview questions.",
-      "Each document must contain 30–20,000 characters, with no more than 30,000 combined. PDFs are limited to 5 MB. Zod checks the JSON response. Quoted passages must occur in the source documents after whitespace and Unicode normalization.",
-      "Results are grouped into Evidenced, Partly evidenced, and Not evidenced. The reviewer can filter the checklist, add notes, save up to 10 named reviews in browser localStorage, or download a plain-text report.",
-      "Standard PDFs are parsed with pdf-parse. Scanned PDFs are rendered and transcribed by the local vision model, and the extracted text can be corrected before analysis.",
-      "There is no public demo. Saved reviews stay in that browser’s localStorage, which is not encrypted.",
+      "A local workspace compares a CV with a job description, groups evidence by requirement, and drafts interview questions with source quotations.",
+      "Runs Gemma 3 through Ollama on the user’s machine; reviewers can check evidence, add notes, and export a report.",
+      "It does not score candidates or recommend hiring decisions. Reviews can be saved in the browser or exported as text; there is no hosted demo.",
     ],
     links: [
       {
@@ -218,9 +212,9 @@ export const projects: readonly Project[] = [
     stack: "Python · Earth Engine · QGIS",
     note: "Research intern, IIRS, ISRO, Dehradun.",
     bullets: [
-      "Identification and Prediction of Algal Bloom on Eastern and Western Coasts of India using MODIS.",
-      "Developed machine learning and deep learning models to predict algal-bloom intensity with a coefficient of determination (R²) of 0.98.",
-      "Processed and analyzed MODIS satellite imagery in Google Earth Engine, with image processing and geospatial visualization in QGIS and Python.",
+      "Studied algal blooms along India’s eastern and western coasts using MODIS satellite imagery.",
+      "Built machine learning and deep learning models to predict bloom intensity, with a best reported R² of 0.98.",
+      "Processed imagery and created geospatial visualizations with Google Earth Engine, Python, and QGIS.",
     ],
   },
   {
