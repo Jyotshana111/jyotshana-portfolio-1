@@ -21,8 +21,6 @@ export const profile = {
   description:
     "Jyotshana is a software developer working across enterprise engineering, applied AI, and geospatial research.",
   email: "jyotshanasingh107@gmail.com",
-  phone: "+91 9473639373",
-  phoneHref: "tel:+919473639373",
   linkedin: "https://www.linkedin.com/in/jyotshanaj/",
   linkedinLabel: "linkedin.com/in/jyotshanaj",
   github: "https://github.com/Jyotshana111",
@@ -33,6 +31,12 @@ export const profile = {
 
 export const intro = [
   "I’m Jyotshana, a software engineer working across enterprise platforms, applied AI, and geospatial research. I build reliable software that makes complex work clearer for the people who use it.",
+] as const
+
+export const affiliations = [
+  { name: "Oracle", mark: "ORACLE", descriptor: "Platform engineering", tone: "oracle" },
+  { name: "IIRS · ISRO", mark: "IIRS / ISRO", descriptor: "Geospatial research", tone: "isro" },
+  { name: "INMAS · DRDO", mark: "INMAS / DRDO", descriptor: "AI research", tone: "drdo" },
 ] as const
 
 export const thanks =
@@ -354,8 +358,8 @@ export const awards = [
 
 export const nav = [
   { href: "/#top", label: "Home" },
-  { href: "/#experience", label: "Experience" },
   { href: "/#work", label: "Work" },
+  { href: "/#experience", label: "Experience" },
   { href: "/background", label: "More" },
   { href: "/#contact", label: "Contact" },
 ] as const
@@ -365,12 +369,6 @@ export const contacts = [
     label: "Email",
     value: profile.email,
     href: `mailto:${profile.email}`,
-    external: false,
-  },
-  {
-    label: "Phone",
-    value: profile.phone,
-    href: profile.phoneHref,
     external: false,
   },
   {

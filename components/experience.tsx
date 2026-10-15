@@ -4,7 +4,7 @@ import { Section } from "@/components/section"
 
 export function Experience() {
   return (
-    <Section id="experience" index="01" title="Experience">
+    <Section id="experience" index="02" title="Experience">
       <p className="mb-8 max-w-[46ch] text-muted-foreground">{experienceLead}</p>
       <ol className="timeline">
         {experience.map((role) => (

@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { profile } from "@/content"
+import { ThemeToggle } from "@/components/theme-toggle"
 
 export function SiteHeader() {
   return (
@@ -8,12 +9,15 @@ export function SiteHeader() {
         <Link href="/#top" className="text-sm font-medium tracking-tight text-foreground">
           {profile.name}
         </Link>
-        <a
-          href={`mailto:${profile.email}`}
-          className="inline-flex min-h-11 items-center text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
-        >
-          Email
-        </a>
+        <div className="flex items-center gap-2">
+          <ThemeToggle />
+          <a
+            href={`mailto:${profile.email}`}
+            className="inline-flex min-h-11 items-center text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+          >
+            Email
+          </a>
+        </div>
       </div>
     </header>
   )

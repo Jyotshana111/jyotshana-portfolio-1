@@ -2,7 +2,7 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-@custom-variant dark (@media (prefers-color-scheme: dark));
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
 @theme inline {
   --color-background: var(--background);
@@ -84,8 +84,7 @@
   --sidebar-ring: oklch(0.461 0.119 36.3);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
+:root[data-theme="dark"] {
     color-scheme: dark;
     --background: oklch(0.187 0.004 84.6);
     --foreground: oklch(0.953 0.013 86.8);
@@ -118,7 +117,6 @@
     --sidebar-accent-foreground: oklch(0.953 0.013 86.8);
     --sidebar-border: oklch(0.34 0.012 75);
     --sidebar-ring: oklch(0.769 0.091 37.9);
-  }
 }
 
 @layer base {

@@ -72,7 +72,6 @@ const jsonLd = {
   name: profile.name,
   jobTitle: profile.role,
   email: profile.email,
-  telephone: "+91-9473639373",
   url: siteUrl,
   sameAs: [profile.linkedin, profile.github],
   alumniOf: {
@@ -87,7 +86,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
       <body className="min-h-dvh bg-background pb-24 font-sans text-foreground antialiased">
         <script
           type="application/ld+json"

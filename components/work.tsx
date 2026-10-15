@@ -5,7 +5,7 @@ import { Section } from "@/components/section"
 
 export function Work() {
   return (
-    <Section id="work" index="02" title="Work">
+    <Section id="work" index="01" title="Selected work">
       <div className="bento">
         {projects.map((project) => (
           <TiltCard

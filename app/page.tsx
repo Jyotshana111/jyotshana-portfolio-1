@@ -6,6 +6,7 @@ import { Research } from "@/components/research"
 import { Dock } from "@/components/dock"
 import { SiteHeader } from "@/components/site-header"
 import { Work } from "@/components/work"
+import { Affiliations } from "@/components/affiliations"
 import { profile } from "@/content"
 
 export default function Page() {
@@ -21,9 +22,10 @@ export default function Page() {
       <main id="content">
         <Hero />
         <Intro />
+        <Affiliations />
         <Research />
-        <Experience />
         <Work />
+        <Experience />
         <Contact />
       </main>
       <Dock />

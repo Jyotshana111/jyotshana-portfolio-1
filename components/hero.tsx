@@ -49,13 +49,6 @@ export function Hero() {
         </div>
         <p className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
           <a
-            href={profile.phoneHref}
-            className="inline-flex min-h-11 items-center underline-offset-4 hover:text-foreground hover:underline"
-          >
-            {profile.phone}
-          </a>
-          <span aria-hidden="true">·</span>
-          <a
             href={profile.linkedin}
             className="inline-flex min-h-11 items-center underline-offset-4 hover:text-foreground hover:underline"
             rel="noreferrer noopener"
