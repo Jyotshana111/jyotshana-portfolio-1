@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import { Background } from "@/components/background"
 import { Dock } from "@/components/dock"
 import { SiteHeader } from "@/components/site-header"
@@ -14,9 +15,9 @@ export default function BackgroundPage() {
     <>
       <SiteHeader />
       <main className="mx-auto min-h-[75vh] w-full max-w-5xl px-5 py-8 sm:px-8">
-        <a href="/#top" className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline">
+        <Link href="/#top" className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline">
           ← Back to portfolio
-        </a>
+        </Link>
         <Background />
       </main>
       <Dock />
