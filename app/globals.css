@@ -292,14 +292,179 @@
   }
 }
 
+.spotlight {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    440px circle at var(--sx, 18%) var(--sy, 12%),
+    color-mix(in oklch, var(--primary) 20%, transparent),
+    transparent 58%
+  );
+  pointer-events: none;
+}
+
+.hero-beams {
+  background:
+    linear-gradient(
+      115deg,
+      transparent 38%,
+      color-mix(in oklch, var(--primary) 22%, transparent) 50%,
+      transparent 62%
+    ),
+    linear-gradient(
+      245deg,
+      transparent 30%,
+      color-mix(in oklch, var(--primary) 12%, transparent) 48%,
+      transparent 64%
+    );
+  background-size: 180% 180%, 160% 160%;
+  background-position: 0% 40%, 100% 60%;
+  animation: beams 16s linear infinite;
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 78%);
+}
+
+.shimmer-button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    color-mix(in oklch, var(--primary-foreground) 50%, transparent) 48%,
+    transparent 76%
+  );
+  transform: translateX(-120%);
+  animation: shimmer 2.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.bento {
+  display: grid;
+  gap: 1rem;
+}
+
+.timeline {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0.4rem;
+  bottom: 0.4rem;
+  left: 0.42rem;
+  width: 1px;
+  background: var(--border);
+}
+
+.timeline::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0.28rem;
+  width: 2px;
+  height: 5rem;
+  background: linear-gradient(to bottom, var(--primary), transparent);
+  animation: trace 6s linear infinite;
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 2.25rem;
+  padding-left: 1.85rem;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  top: 0.45rem;
+  left: 0.18rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  background: var(--primary);
+}
+
+@media (min-width: 768px) {
+  .bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dock a {
+    transition: transform 180ms ease;
+  }
+
+  .dock a:hover {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes beams {
+  from {
+    background-position: 0% 40%, 100% 60%;
+  }
+  to {
+    background-position: 100% 60%, 0% 40%;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-120%);
+  }
+  55%,
+  100% {
+    transform: translateX(120%);
+  }
+}
+
+@keyframes trace {
+  0% {
+    top: 0;
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    top: calc(100% - 5rem);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-beams,
+  .shimmer-button::after,
+  .timeline::after,
+  .dock a {
+    animation: none;
+    transform: none;
+  }
+
+  .hero-beams {
+    opacity: 0.4;
+  }
+}
+
 @media print {
-  header {
+  header,
+  .dock {
     position: static;
   }
 
   .hero-grid,
+  .hero-beams,
+  .spotlight,
   .marquee,
-  .border-beam {
+  .border-beam,
+  .dock {
     display: none;
   }
 

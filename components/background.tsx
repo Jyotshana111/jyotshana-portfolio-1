@@ -1,4 +1,4 @@
-import { awards, education, skillGroups } from "@/content"
+import { awards, education, skillGroups, toolkit } from "@/content"
 import { BulletList } from "@/components/bullet-list"
 import { DateRange } from "@/components/date-range"
 import { Section } from "@/components/section"
@@ -12,6 +12,13 @@ export function Background() {
           <h3 className="text-sm font-medium tracking-tight text-primary">
             Skills and Expertise
           </h3>
+          <div className="mt-5 border border-border bg-card px-4 py-4 sm:px-5">
+            <p className="font-mono text-[0.7rem] tracking-[0.14em] text-primary uppercase">
+              {toolkit.label}
+            </p>
+            <p className="mt-2 font-medium">{toolkit.primary}</p>
+            <p className="mt-1 text-sm text-muted-foreground">{toolkit.secondary}</p>
+          </div>
           <dl className="mt-5 divide-y divide-border border-y border-border">
             {skillGroups.map((group) => (
               <div

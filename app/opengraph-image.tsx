@@ -32,12 +32,12 @@ export default function OpenGraphImage() {
             <div
               style={{
                 fontSize: 22,
-                letterSpacing: "0.16em",
+                letterSpacing: "0.14em",
                 textTransform: "uppercase",
                 color: "#8E3B24",
               }}
             >
-              {profile.role}
+              {profile.eyebrow}
             </div>
             <div
               style={{
@@ -50,20 +50,15 @@ export default function OpenGraphImage() {
             >
               {profile.name}
             </div>
-            <div style={{ marginTop: 16, fontSize: 32, color: "#5F584E" }}>
-              {profile.organization}
-            </div>
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
-            <div style={{ fontSize: 34, lineHeight: 1.3, maxWidth: 860 }}>
+            <div style={{ marginTop: 22, fontSize: 34, lineHeight: 1.15, maxWidth: 760 }}>
               {profile.hook}
             </div>
-            <div style={{ display: "flex", gap: 48, fontSize: 22 }}>
-              <span>M.Tech CGPA 9.57</span>
-              <span>R2 0.98 algal bloom</span>
-              <span>94% issue triage</span>
-            </div>
           </div>
+            <div style={{ display: "flex", gap: 36, fontSize: 22 }}>
+              <span>0.94 label accuracy</span>
+              <span>R2 0.98 algal bloom</span>
+              <span>CGPA 9.57</span>
+            </div>
         </div>
       </div>
     ),

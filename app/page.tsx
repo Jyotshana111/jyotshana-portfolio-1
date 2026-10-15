@@ -3,6 +3,7 @@ import { Contact } from "@/components/contact"
 import { Experience } from "@/components/experience"
 import { Hero } from "@/components/hero"
 import { Intro } from "@/components/intro"
+import { Dock } from "@/components/dock"
 import { SiteHeader } from "@/components/site-header"
 import { Work } from "@/components/work"
 import { profile } from "@/content"
@@ -25,6 +26,7 @@ export default function Page() {
         <Background />
         <Contact />
       </main>
+      <Dock />
       <footer className="border-t border-border">
         <div className="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-5 py-6 text-sm text-muted-foreground sm:px-8">
           <p>{profile.name}</p>

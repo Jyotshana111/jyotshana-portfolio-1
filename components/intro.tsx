@@ -10,9 +10,11 @@ export function Intro() {
         <h2 id="intro-heading" className="mt-10 text-sm font-medium tracking-tight text-primary">
           Introduction
         </h2>
-        <p className="mt-4 max-w-[65ch] text-base leading-relaxed text-pretty sm:text-lg">
-          {intro}
-        </p>
+        <div className="mt-4 max-w-[65ch] space-y-4 text-base leading-relaxed text-pretty sm:text-lg">
+          {intro.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
       </div>
       <div className="mt-10 border-y border-border py-3">
         <Marquee>

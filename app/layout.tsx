@@ -71,14 +71,10 @@ const jsonLd = {
   "@type": "Person",
   name: profile.name,
   jobTitle: profile.role,
-  worksFor: {
-    "@type": "Organization",
-    name: profile.organization,
-  },
   email: profile.email,
   telephone: "+91-9473639373",
   url: siteUrl,
-  sameAs: [profile.linkedin, profile.portfolio],
+  sameAs: [profile.linkedin, profile.github],
   alumniOf: {
     "@type": "CollegeOrUniversity",
     name: "Banasthali Vidyapith",
@@ -92,7 +88,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body className="min-h-dvh bg-background font-sans text-foreground antialiased">
+      <body className="min-h-dvh bg-background pb-24 font-sans text-foreground antialiased">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

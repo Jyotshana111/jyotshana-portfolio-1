@@ -1,5 +1,5 @@
 import { ArrowUpRight, Download, Mail } from "lucide-react"
-import { contacts, profile, thanks } from "@/content"
+import { contactHeading, contacts, profile, thanks } from "@/content"
 import { Button } from "@/components/ui/button"
 
 export function Contact() {
@@ -15,7 +15,7 @@ export function Contact() {
           id="contact-heading"
           className="mt-3 text-[1.65rem] leading-none font-semibold tracking-[-0.03em] sm:text-4xl"
         >
-          Thank you
+          {contactHeading}
         </h2>
         <p className="mt-4 max-w-[40ch] text-lg leading-relaxed text-pretty">
           {thanks}
