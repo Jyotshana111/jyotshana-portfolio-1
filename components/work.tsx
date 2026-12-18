@@ -1,7 +1,13 @@
+import Link from "next/link"
 import { ArrowUpRight } from "lucide-react"
 import { projects } from "@/content"
 import { TiltCard } from "@/components/magic/tilt-card"
 import { Section } from "@/components/section"
+
+const caseStudyPaths: Partial<Record<string, string>> = {
+  "Issue Triage Assistant": "/case-studies/issue-triage",
+  "Recruitment AI Agent": "/case-studies/recruitment-ai-agent",
+}
 
 export function Work() {
   return (
@@ -44,6 +50,17 @@ export function Work() {
               ) : null}
               {project.links ? (
                 <ul className="mt-4 flex flex-wrap gap-2">
+                  {caseStudyPaths[project.title] ? (
+                    <li>
+                      <Link
+                        href={caseStudyPaths[project.title]!}
+                        aria-label={`Read case study: ${project.title}`}
+                        className="inline-flex min-h-11 items-center border border-border px-3 text-sm hover:bg-muted"
+                      >
+                        Case study
+                      </Link>
+                    </li>
+                  ) : null}
                   {project.links.map((link) => (
                     <li key={link.href}>
                       <a
