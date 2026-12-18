@@ -46,7 +46,7 @@ export default async function CaseStudyPage({ params }: RouteProps) {
 function IssueTriage() {
   return (
     <>
-      <div className="[&_section>div]:space-y-5">
+      <div className="[&_section>div]:space-y-5 [&_a+a]:ml-4 [&_strong+span]:ml-2">
 <section className={"border-t border-border pt-6"}>
 <div className={"space-y-3"}>
 <div className={"space-y-3"}>
@@ -62,7 +62,7 @@ function IssueTriage() {
 <aside className={"border border-border bg-card p-5"} aria-label={"On this page"}>
 <p className={"text-pretty"}>{"IN THIS STORY"}</p>
 <nav className={"flex flex-wrap gap-x-4 gap-y-2"}><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#overview"}>{"The idea"}</a><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#workflow"}>{"Workflow"}</a><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#data"}>{"Data and model"}</a><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#evaluation"}>{"Evaluation"}</a><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#architecture"}>{"Architecture"}</a><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#lessons"}>{"Lessons and limits"}</a><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#links"}>{"Project links"}</a></nav><span>{"01 / 02"}</span></aside>
-      <article className="space-y-9 leading-relaxed [&_section]:scroll-mt-24 [&_section]:space-y-4">
+      <article className="space-y-9 leading-relaxed [&_section]:scroll-mt-24 [&_section]:space-y-4 [&_a>strong]:block [&_a>small]:block [&_div>a:has(>small)]:block [&_li>small]:block [&_li>span:first-child]:mr-2 [&_strong+span]:ml-2 [&_li>a+span]:ml-2">
 
 <section className={"border-t border-border pt-6"} id={"overview"}>
 <p className={"text-pretty"}>{"01 / THE IDEA"}</p>
@@ -187,7 +187,7 @@ function IssueTriage() {
 function Recruitment() {
   return (
     <>
-      <div className="[&_section>div]:space-y-5">
+      <div className="[&_section>div]:space-y-5 [&_a+a]:ml-4 [&_strong+span]:ml-2">
 <section className={"border-t border-border pt-6"}>
 <div className={"space-y-3"}>
 <div className={"space-y-3"}>
@@ -203,7 +203,7 @@ function Recruitment() {
 <aside className={"border border-border bg-card p-5"} aria-label={"On this page"}>
 <p className={"text-pretty"}>{"IN THIS STORY"}</p>
 <nav className={"flex flex-wrap gap-x-4 gap-y-2"}><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#overview"}>{"The idea"}</a><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#workflow"}>{"Workflow"}</a><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#model"}>{"Model and checks"}</a><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#experience"}>{"The review experience"}</a><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#engineering"}>{"Engineering choices"}</a><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#limits"}>{"Limits"}</a><a className={"text-primary underline underline-offset-4 hover:text-foreground"} href={"#links"}>{"Project links"}</a></nav><span>{"02 / 02"}</span></aside>
-      <article className="space-y-9 leading-relaxed [&_section]:scroll-mt-24 [&_section]:space-y-4">
+      <article className="space-y-9 leading-relaxed [&_section]:scroll-mt-24 [&_section]:space-y-4 [&_a>strong]:block [&_a>small]:block [&_div>a:has(>small)]:block [&_li>small]:block [&_li>span:first-child]:mr-2 [&_strong+span]:ml-2 [&_li>a+span]:ml-2">
 
 <section className={"border-t border-border pt-6"} id={"overview"}>
 <p className={"text-pretty"}>{"01 / THE IDEA"}</p>
